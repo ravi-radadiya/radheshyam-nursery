@@ -1,5 +1,5 @@
 import Image from "next/image";
-import logo from "@/radheshyam-logo.png";
+import logo from "@/public/images/logo.png";
 import greenhouse from "@/public/images/greenhouse.jpg";
 
 const STAGES = ["Seeded", "Sprouting", "In bloom"] as const;
@@ -30,12 +30,12 @@ export default function Home() {
             preload
             placeholder="blur"
             sizes="(min-width: 1024px) 50vw, 100vw"
-            className="object-cover brightness-65 saturate-110 motion-safe:animate-ken-burns"
+            className="object-cover brightness-75 saturate-110 motion-safe:animate-ken-burns"
           />
           {/* Overall tint + deep gradient behind the caption for legibility */}
-          <div className="absolute inset-0 bg-forest/35" />
-          <div className="absolute inset-0 bg-linear-to-t from-forest from-0% via-forest/80 via-35% to-transparent to-80%" />
-          <div className="absolute inset-x-0 bottom-0 p-6 pr-36 text-background [text-shadow:0_2px_18px_rgba(10,14,6,0.45)] sm:p-8 sm:pr-44 lg:p-12">
+          <div className="absolute inset-0 bg-forest/25" />
+          <div className="absolute inset-0 bg-linear-to-t from-forest/75 from-0% via-forest/45 via-30% to-transparent to-65%" />
+          <div className="absolute inset-x-0 bottom-0 p-6 pr-36 text-background [text-shadow:0_2px_18px_rgba(10,14,6,0.6)] sm:p-8 sm:pr-44 lg:p-12">
             <p className="text-[0.7rem] font-medium uppercase tracking-[0.35em] text-background/85">
               Farm &amp; Nursery
             </p>

@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  /* Brand palette sampled from radheshyam-logo.png */
+  /* Brand palette sampled from public/images/logo.png */
   --background: #f5f1e7;
   --foreground: #1f2913;
   --brand: #596f32;
