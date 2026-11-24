@@ -34,7 +34,7 @@ export default function Home() {
           />
           {/* Overall tint + deep gradient behind the caption for legibility */}
           <div className="absolute inset-0 bg-forest/25" />
-          <div className="absolute inset-0 bg-linear-to-t from-forest/75 from-0% via-forest/45 via-30% to-transparent to-70%" />
+          <div className="absolute inset-0 bg-linear-to-t from-forest/75 from-0% via-forest/45 via-30% to-transparent to-65%" />
           <div className="absolute inset-x-0 bottom-0 p-6 pr-36 text-background [text-shadow:0_2px_18px_rgba(10,14,6,0.6)] sm:p-8 sm:pr-44 lg:p-12">
             <p className="text-[0.7rem] font-medium uppercase tracking-[0.35em] text-background/85">
               Farm &amp; Nursery
